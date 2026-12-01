@@ -1,0 +1,14 @@
+# Build artifacts
+bin/
+*.o
+tests/test_protocol
+test_output.csv
+
+# Market data captures and replay outputs
+*.pcap
+*.csv
+
+# OS / editor metadata
+.DS_Store
+._*
+*.swp
